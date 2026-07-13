@@ -84,8 +84,8 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("👟 Nike AgenticAI Database Dashboard")
-st.markdown("Analyze Nike's customer demographics, sales trends, and golden buyers using **Llama 3.1 & LangGraph** over a cloud-hosted SQLite database.")
+st.title("AgenticAI Data Analyst")
+st.markdown("Analyze customer demographics, sales trends, and golden buyers using **Llama 3.1 & LangGraph** over a cloud-hosted SQLite database.")
 
 # Session States initialization
 if "web_history" not in st.session_state:
